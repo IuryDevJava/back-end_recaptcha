@@ -14,6 +14,7 @@ import java.io.IOException;
 import java.util.Collections;
 import java.util.List;
 
+/*@CrossOrigin(origins = "https://www.icdigitalexperience.com.br")*/
 @RestController
 @RequestMapping("/chat")
 public class ChatController {
