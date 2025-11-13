@@ -19,6 +19,9 @@ public class ChatMessage {
     @Column(columnDefinition = "TEXT")
     private String text;
 
+    @Column(name = "audio_url")
+    private String audioUrl;
+
     @Column(length = 20)
     private String type;
 

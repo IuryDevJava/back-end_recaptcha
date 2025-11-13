@@ -6,6 +6,7 @@ target/
 
 /.env
 /src/main/resources/application-dev.properties
+/uploads/audio
 
 ### STS ###
 .apt_generated
