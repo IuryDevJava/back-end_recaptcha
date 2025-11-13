@@ -5,7 +5,7 @@ import lombok.Data;
 
 @Data
 @AllArgsConstructor
-public class StartChatResponse {
+public class UserSessionResponse {
     private String sessionId;
     private String name;
 }
